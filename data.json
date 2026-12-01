@@ -55,7 +55,6 @@
         "traveler",
         "kicked-out",
         "supporter",
-        "dasha-outcast",
         "afisha",
         "cinephile"
       ],
@@ -64,7 +63,6 @@
         "gun-cp",
         "strigoi-night",
         "oberwave",
-        "dasha-banfall",
         "spb-witchhunt",
         "cormentor-ban"
       ]
@@ -115,13 +113,11 @@
         "cinephile",
         "pedant",
         "burlesque-hater",
-        "dressed-up",
-        "dasha-outcast"
+        "dressed-up"
       ],
       "events": [
         "tigran-case",
         "burlesque-war",
-        "dasha-banfall",
         "spb-witchhunt",
         "cormentor-ban",
         "normie-war"
@@ -225,15 +221,13 @@
         "cat-person",
         "touchy",
         "suburb",
-        "dasha-outcast",
         "gup-regular",
         "cynic",
         "beer-sommelier",
         "brawler"
       ],
       "events": [
-        "tigran-case",
-        "dasha-banfall"
+        "tigran-case"
       ]
     },
     {
@@ -258,8 +252,7 @@
       ],
       "events": [
         "gta6",
-        "cormentor-ban",
-        "dasha-banfall"
+        "cormentor-ban"
       ]
     },
     {
@@ -361,7 +354,6 @@
         "pedant",
         "burlesque-hater",
         "moscow-native",
-        "dasha-outcast",
         "night-owl",
         "needler",
         "ebm"
@@ -369,7 +361,6 @@
       "events": [
         "kg-raids",
         "burlesque-war",
-        "dasha-banfall",
         "gta6"
       ]
     },
@@ -1261,11 +1252,6 @@
       "text": "Банит людей в чатах или в ЧС."
     },
     {
-      "id": "dasha-outcast",
-      "label": "клуб Дашейотверженных",
-      "text": "Оказался в ЧС у Даши Грим."
-    },
-    {
       "id": "kicked-out",
       "label": "изгнанник",
       "text": "Был выгнан из чата или клуба."
@@ -1698,12 +1684,6 @@
       "reason": "сочувствует изгнанным"
     },
     {
-      "from": "dasha-outcast",
-      "to": "dasha-outcast",
-      "score": 1,
-      "reason": "клуб Дашейотверженных"
-    },
-    {
       "from": "kicked-out",
       "to": "chat-admin",
       "score": -1,
@@ -1973,11 +1953,6 @@
       "id": "napkin-scandal",
       "label": "Салфеточный скандал в Нейборе",
       "text": "Бармены Нейборхуда наехали на Женю из-за салфеток в туалете и выгнали тусовку в 3:40."
-    },
-    {
-      "id": "dasha-banfall",
-      "label": "Банопад Даши Грим",
-      "text": "Выяснилось, что у Даши в ЧС полчата: Воеслав, Виктор, Kay, Dimu."
     },
     {
       "id": "spb-witchhunt",
