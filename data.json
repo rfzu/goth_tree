@@ -1,0 +1,3373 @@
+{
+  "actual_count": 60,
+  "people": [
+    {
+      "id": "1",
+      "number": 1,
+      "name": "Киселев",
+      "aliases": [
+        "Дрон",
+        "Андрей Викторович",
+        "@xsagoth"
+      ],
+      "traits": [
+        "guy",
+        "chat-admin",
+        "band-member",
+        "vtm",
+        "tabletop",
+        "black-metal",
+        "subculture-purist",
+        "football-hater",
+        "kg-oldschool",
+        "cinephile",
+        "beer-sommelier",
+        "banhammer",
+        "workaholic",
+        "game-dev"
+      ],
+      "events": [
+        "gun-cp",
+        "tigran-case",
+        "cormentor-ban",
+        "normie-war",
+        "gta6",
+        "spirit-night",
+        "burlesque-war",
+        "napkin-scandal"
+      ]
+    },
+    {
+      "id": "2",
+      "number": 2,
+      "name": "Dimu Blvck",
+      "aliases": [
+        "Дима"
+      ],
+      "traits": [
+        "guy",
+        "newsfeed",
+        "butt-news",
+        "football",
+        "moscow-native",
+        "no-excuses",
+        "normie-theory",
+        "traveler",
+        "kicked-out",
+        "supporter",
+        "dasha-outcast",
+        "afisha",
+        "cinephile"
+      ],
+      "events": [
+        "kg-raids",
+        "gun-cp",
+        "strigoi-night",
+        "oberwave",
+        "dasha-banfall",
+        "spb-witchhunt",
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "3",
+      "number": 3,
+      "name": "𝕬𝖓𝖉𝖗𝖊𝖞 𝕻.",
+      "aliases": [
+        "Андрей П."
+      ],
+      "traits": [
+        "guy",
+        "heavy-drinker",
+        "storyteller",
+        "kg-oldschool",
+        "cemetery",
+        "cancel-skeptic",
+        "security-beef",
+        "kicked-out",
+        "ebm",
+        "lecturer",
+        "gamer",
+        "meme-lord"
+      ],
+      "events": [
+        "kg-raids",
+        "gun-cp",
+        "tigran-case",
+        "strigoi-night",
+        "cemetery-27",
+        "cormentor-ban",
+        "gta6"
+      ]
+    },
+    {
+      "id": "4",
+      "number": 4,
+      "name": "Kay",
+      "traits": [
+        "guy",
+        "meme-lord",
+        "iron",
+        "bench-100",
+        "needler",
+        "cancel-skeptic",
+        "gup-hater",
+        "cinephile",
+        "pedant",
+        "burlesque-hater",
+        "dressed-up",
+        "dasha-outcast"
+      ],
+      "events": [
+        "tigran-case",
+        "burlesque-war",
+        "dasha-banfall",
+        "spb-witchhunt",
+        "cormentor-ban",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "5",
+      "number": 5,
+      "name": "Ли Александр",
+      "aliases": [
+        "Тех"
+      ],
+      "traits": [
+        "guy",
+        "vibe-coder",
+        "game-dev",
+        "ai-art",
+        "it-guy",
+        "explorer",
+        "iron",
+        "gamer",
+        "black-metal",
+        "normie-theory",
+        "evil-exes",
+        "king-fan",
+        "night-owl"
+      ],
+      "events": [
+        "normie-war",
+        "cormentor-ban",
+        "gta6",
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "6",
+      "number": 6,
+      "name": "Игорь Шаповалов 2",
+      "aliases": [
+        "Игорь"
+      ],
+      "traits": [
+        "guy",
+        "brawler",
+        "heavy-drinker",
+        "security-beef",
+        "explorer",
+        "kg-oldschool",
+        "burlesque-hater",
+        "gup-regular",
+        "needler"
+      ],
+      "events": [
+        "kg-raids",
+        "gun-cp",
+        "strigoi-night",
+        "burlesque-war",
+        "inferno-night",
+        "tigran-case"
+      ]
+    },
+    {
+      "id": "7",
+      "number": 7,
+      "name": "Mark Bogomolov",
+      "aliases": [
+        "Марк"
+      ],
+      "traits": [
+        "guy",
+        "supporter",
+        "longread",
+        "king-fan",
+        "cinephile",
+        "dark-music-digger",
+        "cancel-skeptic",
+        "tabletop",
+        "brawler",
+        "kg-oldschool"
+      ],
+      "events": [
+        "kg-raids",
+        "spb-witchhunt",
+        "cormentor-ban",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "8",
+      "number": 8,
+      "name": "Voeslav",
+      "aliases": [
+        "Воеслав"
+      ],
+      "traits": [
+        "guy",
+        "black-metal",
+        "meme-lord",
+        "heavy-drinker",
+        "game-dev",
+        "cat-person",
+        "touchy",
+        "suburb",
+        "dasha-outcast",
+        "gup-regular",
+        "cynic",
+        "beer-sommelier",
+        "brawler"
+      ],
+      "events": [
+        "tigran-case",
+        "dasha-banfall"
+      ]
+    },
+    {
+      "id": "9",
+      "number": 9,
+      "name": "Yaroslav Kolobkov",
+      "aliases": [
+        "Ярослав"
+      ],
+      "traits": [
+        "guy",
+        "tabletop",
+        "gamer",
+        "hardware",
+        "it-guy",
+        "vibe-coder",
+        "peacemaker",
+        "night-owl",
+        "no-excuses",
+        "cinephile",
+        "supporter"
+      ],
+      "events": [
+        "gta6",
+        "cormentor-ban",
+        "dasha-banfall"
+      ]
+    },
+    {
+      "id": "10",
+      "number": 10,
+      "name": "Александр Ткач",
+      "aliases": [
+        "Саша Ткач"
+      ],
+      "traits": [
+        "guy",
+        "shutterbug",
+        "retro-car",
+        "traveler",
+        "explorer",
+        "cemetery",
+        "deathrock",
+        "dark-music-digger",
+        "gamer",
+        "gup-regular"
+      ],
+      "events": [
+        "gun-cp",
+        "tkach-flat",
+        "sacrothorn",
+        "gta6",
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "11",
+      "number": 11,
+      "name": "Arthur Arapov",
+      "aliases": [
+        "Артур"
+      ],
+      "traits": [
+        "guy",
+        "party-org",
+        "gup-crew",
+        "lecturer",
+        "banhammer",
+        "cinephile"
+      ],
+      "events": [
+        "gun-cp",
+        "strigoi-night",
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "12",
+      "number": 12,
+      "name": "Almost Dead Man",
+      "traits": [
+        "guy",
+        "butt-news",
+        "meme-lord",
+        "dark-music-digger",
+        "heavy-drinker",
+        "black-metal",
+        "cemetery",
+        "gup-regular"
+      ],
+      "events": [
+        "gun-cp",
+        "cemetery-27",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "13",
+      "number": 13,
+      "name": "Аки",
+      "traits": [
+        "lady",
+        "cynic",
+        "ebm",
+        "cancel-skeptic",
+        "gup-hater",
+        "longread"
+      ],
+      "events": [
+        "spb-witchhunt",
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "14",
+      "number": 14,
+      "name": "Victor Suslov",
+      "aliases": [
+        "Виктор"
+      ],
+      "traits": [
+        "guy",
+        "it-guy",
+        "hardware",
+        "pedant",
+        "burlesque-hater",
+        "moscow-native",
+        "dasha-outcast",
+        "night-owl",
+        "needler",
+        "ebm"
+      ],
+      "events": [
+        "kg-raids",
+        "burlesque-war",
+        "dasha-banfall",
+        "gta6"
+      ]
+    },
+    {
+      "id": "15",
+      "number": 15,
+      "name": "Даша Грим",
+      "traits": [
+        "lady",
+        "banhammer",
+        "believe-victims",
+        "needler",
+        "gup-hater"
+      ],
+      "events": [
+        "dasha-banfall",
+        "burlesque-war",
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "16",
+      "number": 16,
+      "name": "Сабинович",
+      "traits": [
+        "lady",
+        "heartbroken",
+        "vtm",
+        "tabletop"
+      ],
+      "events": [
+        "kg-raids"
+      ]
+    },
+    {
+      "id": "17",
+      "number": 17,
+      "name": "blank",
+      "traits": [
+        "guy",
+        "hardware",
+        "it-guy",
+        "vibe-coder",
+        "iron",
+        "newsfeed",
+        "butt-news",
+        "gamer",
+        "night-owl"
+      ],
+      "events": [
+        "gta6",
+        "vinyl-null"
+      ]
+    },
+    {
+      "id": "18",
+      "number": 18,
+      "name": "Tea",
+      "traits": [
+        "lady",
+        "dark-music-digger",
+        "anti-ai-art",
+        "vtm",
+        "longread",
+        "supporter",
+        "game-dev",
+        "party-org"
+      ],
+      "events": [
+        "oberwave",
+        "spb-witchhunt"
+      ]
+    },
+    {
+      "id": "19",
+      "number": 19,
+      "name": "M T",
+      "traits": [
+        "lady",
+        "dj",
+        "party-org",
+        "gup-crew",
+        "band-member",
+        "ebm",
+        "needler"
+      ],
+      "events": [
+        "gun-cp"
+      ]
+    },
+    {
+      "id": "20",
+      "number": 20,
+      "name": "Ешка Мутаборова",
+      "aliases": [
+        "Ешка"
+      ],
+      "traits": [
+        "lady",
+        "afisha",
+        "burlesque-fan",
+        "incel-hater",
+        "needler"
+      ],
+      "events": [
+        "strigoi-night",
+        "burlesque-war",
+        "spirit-night"
+      ]
+    },
+    {
+      "id": "21",
+      "number": 21,
+      "name": "Дмитрий Олегович Славянин",
+      "traits": [
+        "guy",
+        "teetotal",
+        "band-member",
+        "it-guy",
+        "gamer",
+        "needler"
+      ],
+      "events": [
+        "tkach-flat"
+      ]
+    },
+    {
+      "id": "22",
+      "number": 22,
+      "name": "Yana Sylph",
+      "aliases": [
+        "Яна"
+      ],
+      "traits": [
+        "lady",
+        "afisha",
+        "ebm",
+        "traveler",
+        "cinephile",
+        "dark-music-digger"
+      ],
+      "events": [
+        "vinyl-null",
+        "napkin-scandal"
+      ]
+    },
+    {
+      "id": "23",
+      "number": 23,
+      "name": "Владислав Андреев Джиза",
+      "aliases": [
+        "Джиза",
+        "Влад"
+      ],
+      "traits": [
+        "guy",
+        "named-vlad",
+        "iron",
+        "bench-100",
+        "suburb",
+        "heavy-drinker"
+      ],
+      "events": [
+        "spirit-night"
+      ]
+    },
+    {
+      "id": "24",
+      "number": 24,
+      "name": "Cormentor",
+      "aliases": [
+        "Паша",
+        "Доктор"
+      ],
+      "traits": [
+        "guy",
+        "cynic",
+        "incel-humor",
+        "heavy-drinker",
+        "workaholic",
+        "longread",
+        "kicked-out",
+        "evil-exes"
+      ],
+      "events": [
+        "spb-witchhunt",
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "25",
+      "number": 25,
+      "name": "Dmitriy",
+      "aliases": [
+        "Король готов"
+      ],
+      "traits": [
+        "guy",
+        "beer-sommelier",
+        "newsfeed",
+        "suburb",
+        "storyteller"
+      ],
+      "events": [
+        "inferno-night",
+        "vinyl-null"
+      ]
+    },
+    {
+      "id": "26",
+      "number": 26,
+      "name": "Olga",
+      "aliases": [
+        "Оля"
+      ],
+      "traits": [
+        "lady",
+        "miniatures",
+        "gamer"
+      ],
+      "events": [
+        "gta6",
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "27",
+      "number": 27,
+      "name": "Valdemar Lynn",
+      "traits": [
+        "guy",
+        "teetotal",
+        "dressed-up",
+        "vtm",
+        "supporter",
+        "peacemaker",
+        "heartbroken",
+        "gup-regular",
+        "gamer"
+      ],
+      "events": [
+        "gun-cp"
+      ]
+    },
+    {
+      "id": "28",
+      "number": 28,
+      "name": "🦇 𝐎𝐥𝐲𝐚 𝐒𝐭𝐚𝐫𝐯𝐢𝐧𝐚 🦇",
+      "aliases": [
+        "Olya Starvina"
+      ],
+      "traits": [
+        "lady",
+        "burlesque-fan",
+        "incel-hater",
+        "teetotal",
+        "cat-person",
+        "touchy",
+        "dressed-up"
+      ],
+      "events": [
+        "burlesque-war",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "29",
+      "number": 29,
+      "name": "༒︎Dein Kuss༒︎",
+      "aliases": [
+        "Dein Kuss"
+      ],
+      "traits": [
+        "guy",
+        "workaholic"
+      ],
+      "events": [
+        "spirit-night"
+      ]
+    },
+    {
+      "id": "30",
+      "number": 30,
+      "name": "Ведьмочка Эльф",
+      "aliases": [
+        "DJ Witch Elf"
+      ],
+      "traits": [
+        "lady",
+        "dj",
+        "deathrock",
+        "ebm",
+        "believe-victims",
+        "party-org",
+        "afisha"
+      ],
+      "events": [
+        "gun-cp",
+        "tigran-case",
+        "napkin-scandal"
+      ]
+    },
+    {
+      "id": "31",
+      "number": 31,
+      "name": "Grigorii",
+      "aliases": [
+        "Гриша"
+      ],
+      "traits": [
+        "guy",
+        "gensec",
+        "iron",
+        "brawler",
+        "gamer",
+        "kg-oldschool",
+        "normie-theory",
+        "dressed-up"
+      ],
+      "events": [
+        "kg-raids",
+        "gta6",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "32",
+      "number": 32,
+      "name": "Vasildor",
+      "traits": [
+        "guy",
+        "meme-lord",
+        "cinephile",
+        "iron"
+      ],
+      "events": [
+        "normie-war",
+        "oberwave"
+      ]
+    },
+    {
+      "id": "33",
+      "number": 33,
+      "name": "Devaslav",
+      "traits": [
+        "guy",
+        "dressed-up",
+        "traveler"
+      ],
+      "events": [
+        "strigoi-night",
+        "oberwave",
+        "vinyl-null"
+      ]
+    },
+    {
+      "id": "34",
+      "number": 34,
+      "name": "𝕷𝖆𝖈𝖍𝖗𝖎𝖒𝖆𝖊",
+      "aliases": [
+        "Lachrimae"
+      ],
+      "traits": [
+        "lady",
+        "gup-regular",
+        "heavy-drinker"
+      ],
+      "events": []
+    },
+    {
+      "id": "35",
+      "number": 35,
+      "name": "Akros",
+      "traits": [
+        "guy",
+        "retro-car",
+        "gamer"
+      ],
+      "events": [
+        "kg-raids",
+        "gta6"
+      ]
+    },
+    {
+      "id": "36",
+      "number": 36,
+      "name": "Roman Munster",
+      "aliases": [
+        "Ромка"
+      ],
+      "traits": [
+        "guy",
+        "needler",
+        "meme-lord"
+      ],
+      "events": [
+        "cormentor-ban"
+      ]
+    },
+    {
+      "id": "37",
+      "number": 37,
+      "name": "Misha Dioxin",
+      "traits": [
+        "guy",
+        "teetotal",
+        "pedant",
+        "cancel-skeptic"
+      ],
+      "events": [
+        "tigran-case",
+        "normie-war"
+      ]
+    },
+    {
+      "id": "38",
+      "number": 38,
+      "name": "Y",
+      "aliases": [
+        "Скай"
+      ],
+      "traits": [
+        "guy",
+        "incel-humor",
+        "cynic",
+        "needler",
+        "burlesque-hater",
+        "evil-exes"
+      ],
+      "events": [
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "39",
+      "number": 39,
+      "name": "Алексий Диекаце Харконнен",
+      "aliases": [
+        "Харконнен"
+      ],
+      "traits": [
+        "guy",
+        "cemetery",
+        "teetotal"
+      ],
+      "events": []
+    },
+    {
+      "id": "40",
+      "number": 40,
+      "name": "Elizabeth Bathory",
+      "aliases": [
+        "Федька"
+      ],
+      "traits": [
+        "lady",
+        "burlesque-fan"
+      ],
+      "events": [
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "41",
+      "number": 41,
+      "name": "Александр DD",
+      "traits": [
+        "guy",
+        "subculture-purist"
+      ],
+      "events": [
+        "normie-war"
+      ]
+    },
+    {
+      "id": "42",
+      "number": 42,
+      "name": "Michael",
+      "traits": [
+        "guy",
+        "iron",
+        "night-owl"
+      ],
+      "events": [
+        "vinyl-null"
+      ]
+    },
+    {
+      "id": "43",
+      "number": 43,
+      "name": "Александра Сергеева",
+      "traits": [
+        "lady",
+        "peacemaker"
+      ],
+      "events": [
+        "sacrothorn"
+      ]
+    },
+    {
+      "id": "44",
+      "number": 44,
+      "name": "Миша Здоровяк Дискотека",
+      "aliases": [
+        "Здоровяк"
+      ],
+      "traits": [
+        "guy",
+        "tru-police"
+      ],
+      "events": [
+        "tigran-case"
+      ]
+    },
+    {
+      "id": "45",
+      "number": 45,
+      "name": "𝐘𝐚𝐧𝐚 M̶̭̔@̸͋ L̷̨̓k̵̞͐@̵̦͑v̴̥̀ĩ̸͇@̷̜̐n̵̹̚ 𝕻𝖍𝖊𝖑𝖆",
+      "aliases": [
+        "Yana Malkavian"
+      ],
+      "traits": [
+        "lady",
+        "cybergoth"
+      ],
+      "events": []
+    },
+    {
+      "id": "46",
+      "number": 46,
+      "name": "elderberryblazer Настя девятка",
+      "aliases": [
+        "Настя девятка"
+      ],
+      "traits": [
+        "lady",
+        "storyteller"
+      ],
+      "events": []
+    },
+    {
+      "id": "47",
+      "number": 47,
+      "name": "Arya🩻",
+      "aliases": [
+        "Arya"
+      ],
+      "traits": [
+        "lady",
+        "gup-regular"
+      ],
+      "events": [
+        "vinyl-null",
+        "spirit-night"
+      ]
+    },
+    {
+      "id": "48",
+      "number": 48,
+      "name": "Wilhelmina Novak",
+      "traits": [
+        "lady",
+        "dark-music-digger"
+      ],
+      "events": []
+    },
+    {
+      "id": "49",
+      "number": 49,
+      "name": "Сашка ️",
+      "aliases": [
+        "Сашка"
+      ],
+      "traits": [
+        "lady",
+        "dj"
+      ],
+      "events": [
+        "inferno-night"
+      ]
+    },
+    {
+      "id": "50",
+      "number": 50,
+      "name": "Вася Шишкин Тиньков",
+      "traits": [
+        "guy",
+        "gamer"
+      ],
+      "events": []
+    },
+    {
+      "id": "51",
+      "number": 51,
+      "name": "Владислав Фенибутов",
+      "aliases": [
+        "Фенибутов"
+      ],
+      "traits": [
+        "guy",
+        "named-vlad",
+        "tru-police"
+      ],
+      "events": []
+    },
+    {
+      "id": "52",
+      "number": 52,
+      "name": "Кристина Лукошкина",
+      "traits": [
+        "lady",
+        "vlad-lover",
+        "afisha"
+      ],
+      "events": []
+    },
+    {
+      "id": "53",
+      "number": 53,
+      "name": "Гоша",
+      "traits": [
+        "guy",
+        "gamer"
+      ],
+      "events": [
+        "gta6"
+      ]
+    },
+    {
+      "id": "54",
+      "number": 54,
+      "name": "Industrialist",
+      "traits": [
+        "guy",
+        "heavy-drinker"
+      ],
+      "events": []
+    },
+    {
+      "id": "55",
+      "number": 55,
+      "name": "Андрей Терещенко",
+      "aliases": [
+        "Андрей Т."
+      ],
+      "traits": [
+        "guy",
+        "party-org",
+        "lecturer",
+        "burlesque-fan",
+        "cinephile"
+      ],
+      "events": [
+        "strigoi-night",
+        "tkach-flat",
+        "burlesque-war"
+      ]
+    },
+    {
+      "id": "56",
+      "number": 56,
+      "name": "𓋹世界の再世神６𝕯𝕬𝕶𓋹 ꧁ⰞⰰⰄⰰⰍ.wad꧂",
+      "aliases": [
+        "wad"
+      ],
+      "traits": [
+        "guy",
+        "dark-music-digger"
+      ],
+      "events": [
+        "inferno-night"
+      ]
+    },
+    {
+      "id": "57",
+      "number": 57,
+      "name": "Лилит🕷",
+      "aliases": [
+        "Лилит"
+      ],
+      "traits": [
+        "lady",
+        "kg-oldschool",
+        "traveler"
+      ],
+      "events": [
+        "kg-raids"
+      ]
+    },
+    {
+      "id": "58",
+      "number": 58,
+      "name": "Alexey B",
+      "traits": [
+        "guy",
+        "king-fan",
+        "dark-music-digger"
+      ],
+      "events": []
+    },
+    {
+      "id": "59",
+      "number": 59,
+      "name": "Эльвира",
+      "traits": [
+        "lady"
+      ],
+      "events": []
+    },
+    {
+      "id": "60",
+      "number": 60,
+      "name": "Tatiana Detrit",
+      "traits": [
+        "lady",
+        "incel-hater",
+        "needler"
+      ],
+      "events": []
+    }
+  ],
+  "traits": [
+    {
+      "id": "lady",
+      "label": "дама",
+      "text": "Девушка в чате."
+    },
+    {
+      "id": "guy",
+      "label": "парень",
+      "text": "Парень в чате."
+    },
+    {
+      "id": "chat-admin",
+      "label": "админ Гот-чата",
+      "text": "Добавляет и удаляет людей, «официальное лицо» Goth Chat."
+    },
+    {
+      "id": "gensec",
+      "label": "генсек Дрона",
+      "text": "Делает «официальные заявления от имени Дрона»."
+    },
+    {
+      "id": "party-org",
+      "label": "организатор",
+      "text": "Делает вечеринки, лекции или промо своих событий."
+    },
+    {
+      "id": "gup-crew",
+      "label": "команда GUN/GUP",
+      "text": "Оргкоманда Goths Undead: анонсы, лайнап, билеты, баны в их чате."
+    },
+    {
+      "id": "dj",
+      "label": "за пультом",
+      "text": "Диджеит на тусовках и афтерпати."
+    },
+    {
+      "id": "band-member",
+      "label": "играет в группе",
+      "text": "Выступает со своей группой или музыкальным проектом."
+    },
+    {
+      "id": "shutterbug",
+      "label": "снимает тусовки",
+      "text": "Ходит на концерты с камерой, выкладывает фото."
+    },
+    {
+      "id": "afisha",
+      "label": "ходячая афиша",
+      "text": "Постоянно кидает анонсы, промокоды и зовёт народ."
+    },
+    {
+      "id": "newsfeed",
+      "label": "новостная лента",
+      "text": "Репостит новости пачками."
+    },
+    {
+      "id": "butt-news",
+      "label": "жопная рубрика",
+      "text": "Ведёт или подкармливает «готическую жопную рубрику»."
+    },
+    {
+      "id": "vtm",
+      "label": "Маскарад",
+      "text": "Играет или разбирается в Vampire: the Masquerade."
+    },
+    {
+      "id": "tabletop",
+      "label": "настольщик",
+      "text": "Любит настолки и карточные игры."
+    },
+    {
+      "id": "gamer",
+      "label": "геймер",
+      "text": "Активно играет в видеоигры."
+    },
+    {
+      "id": "vibe-coder",
+      "label": "вайбкодер",
+      "text": "Пишет код с нейронками."
+    },
+    {
+      "id": "ai-art",
+      "label": "нейроарт",
+      "text": "Делает картинки и игры через ИИ."
+    },
+    {
+      "id": "anti-ai-art",
+      "label": "против нейроарта",
+      "text": "Считает, что нейроарт «выглядит как говно»."
+    },
+    {
+      "id": "game-dev",
+      "label": "делает игру",
+      "text": "Делал или делает свою игру (Godot, RPG Maker)."
+    },
+    {
+      "id": "hardware",
+      "label": "железячник",
+      "text": "Видюхи, драйверы, 3D-печать, пейджеры."
+    },
+    {
+      "id": "it-guy",
+      "label": "айтишник",
+      "text": "Работает в IT."
+    },
+    {
+      "id": "iron",
+      "label": "тягает железо",
+      "text": "Ходит в зал или качается дома."
+    },
+    {
+      "id": "bench-100",
+      "label": "жим за сотню",
+      "text": "Жмёт за 100 кг и любит этим меряться."
+    },
+    {
+      "id": "retro-car",
+      "label": "ретро-автомобилист",
+      "text": "Ездит на старой машине и любит ретро-авто."
+    },
+    {
+      "id": "traveler",
+      "label": "путешественник",
+      "text": "Кёниг, WGT, Mera Luna, Казахстан."
+    },
+    {
+      "id": "explorer",
+      "label": "заброшки",
+      "text": "Лазает по заброшкам, кирхам и промзонам."
+    },
+    {
+      "id": "cemetery",
+      "label": "кладбищенский романтик",
+      "text": "Гуляет по кладбищам, снимает их или знает всё про морги и трупы."
+    },
+    {
+      "id": "teetotal",
+      "label": "трезвенник",
+      "text": "Не пьёт или почти не пьёт."
+    },
+    {
+      "id": "heavy-drinker",
+      "label": "любит накидаться",
+      "text": "Может выпить много и часто об этом пишет."
+    },
+    {
+      "id": "no-excuses",
+      "label": "пьяный — не оправдание",
+      "text": "Не принимает пьяные отмазки."
+    },
+    {
+      "id": "beer-sommelier",
+      "label": "пивной эксперт",
+      "text": "Разбирается в ценах и сортах пива по барам."
+    },
+    {
+      "id": "brawler",
+      "label": "дерётся на тусах",
+      "text": "Был в драке на вечеринке или у метро."
+    },
+    {
+      "id": "security-beef",
+      "label": "не пускают в бар",
+      "text": "Охрана или бар «Место» не пускают."
+    },
+    {
+      "id": "kg-oldschool",
+      "label": "свой на Китай-городе",
+      "text": "Давно тусуется на КГ и знает местный лор."
+    },
+    {
+      "id": "cancel-skeptic",
+      "label": "против культуры отмены",
+      "text": "Требует пруфов и суда, а не самосуда в чатах."
+    },
+    {
+      "id": "believe-victims",
+      "label": "верит пострадавшим",
+      "text": "Считает, что публичных обвинений достаточно."
+    },
+    {
+      "id": "banhammer",
+      "label": "банхаммер",
+      "text": "Банит людей в чатах или в ЧС."
+    },
+    {
+      "id": "dasha-outcast",
+      "label": "клуб Дашейотверженных",
+      "text": "Оказался в ЧС у Даши Грим."
+    },
+    {
+      "id": "kicked-out",
+      "label": "изгнанник",
+      "text": "Был выгнан из чата или клуба."
+    },
+    {
+      "id": "evil-exes",
+      "label": "Злые Бывшие",
+      "text": "Состоит в чате «Злые Бывшие» у Ли."
+    },
+    {
+      "id": "gup-regular",
+      "label": "завсегдатай GUN",
+      "text": "Регулярно ходит на Goths Undead."
+    },
+    {
+      "id": "gup-hater",
+      "label": "обходит GUN стороной",
+      "text": "Не ходит на ГУП или не сидит в их чате из-за админов."
+    },
+    {
+      "id": "burlesque-fan",
+      "label": "за бурлеск",
+      "text": "Считает бурлеск искусством."
+    },
+    {
+      "id": "burlesque-hater",
+      "label": "бурлеск — не моё",
+      "text": "Не видит разницы со стриптизом или критикует."
+    },
+    {
+      "id": "incel-humor",
+      "label": "инцельные шутки",
+      "text": "Шутит про баб, жирух и одиночество."
+    },
+    {
+      "id": "incel-hater",
+      "label": "не терпит инцелов",
+      "text": "Огрызается на инцельные шутки."
+    },
+    {
+      "id": "cynic",
+      "label": "циник",
+      "text": "Нигилизм, «биопроблемы», чёрный взгляд на любовь."
+    },
+    {
+      "id": "heartbroken",
+      "label": "разбитое сердце",
+      "text": "Недавно рассталась или грустит о бывших."
+    },
+    {
+      "id": "supporter",
+      "label": "жилетка чата",
+      "text": "Поддерживает тех, кому плохо."
+    },
+    {
+      "id": "longread",
+      "label": "пишет простыни",
+      "text": "Длинные посты, манифесты и разборы."
+    },
+    {
+      "id": "peacemaker",
+      "label": "миротворец",
+      "text": "Гасит срачи и предлагает закопать топор."
+    },
+    {
+      "id": "dressed-up",
+      "label": "готический аутфит",
+      "text": "Следит за образом: фрак, жабо, нашивки, сам шьёт вещи с черепами."
+    },
+    {
+      "id": "miniatures",
+      "label": "красит фигурки",
+      "text": "Профессионально красит и шлифует миниатюры."
+    },
+    {
+      "id": "king-fan",
+      "label": "кинговед",
+      "text": "Читает Стивена Кинга."
+    },
+    {
+      "id": "cinephile",
+      "label": "киноман",
+      "text": "Обсуждает фильмы и сериалы."
+    },
+    {
+      "id": "dark-music-digger",
+      "label": "копатель музыки",
+      "text": "Кидает редкие треки с bandcamp и знает сцену."
+    },
+    {
+      "id": "ebm",
+      "label": "электро и EBM",
+      "text": "Индастриал, EBM, дарк-электро, darkwave."
+    },
+    {
+      "id": "black-metal",
+      "label": "блэкарь",
+      "text": "Слушает блэк, Mgla, пост-БМ."
+    },
+    {
+      "id": "deathrock",
+      "label": "дезрок и постпанк",
+      "text": "Deathrock, постпанк, британская новая волна."
+    },
+    {
+      "id": "cybergoth",
+      "label": "кибергот",
+      "text": "Носит киберготский образ."
+    },
+    {
+      "id": "tru-police",
+      "label": "проверяет на тру",
+      "text": "Выясняет, кто тут «не тру»."
+    },
+    {
+      "id": "meme-lord",
+      "label": "мемодел",
+      "text": "Мемы — топливо чата."
+    },
+    {
+      "id": "needler",
+      "label": "подкалывает",
+      "text": "Любит поддеть собеседника."
+    },
+    {
+      "id": "touchy",
+      "label": "ранимый",
+      "text": "Тяжело переносит подколы и нападки."
+    },
+    {
+      "id": "football",
+      "label": "футбол",
+      "text": "Болеет за Спартак и играет сам."
+    },
+    {
+      "id": "football-hater",
+      "label": "футбол — дроч",
+      "text": "Не понимает фанатов футбола."
+    },
+    {
+      "id": "moscow-native",
+      "label": "коренной москвич",
+      "text": "Москвич с рождения."
+    },
+    {
+      "id": "suburb",
+      "label": "из Подмосковья",
+      "text": "Химки, Зеленоград, Дзержинский."
+    },
+    {
+      "id": "normie-theory",
+      "label": "теоретик нормисов",
+      "text": "Выводит, кто нормис по образу жизни."
+    },
+    {
+      "id": "subculture-purist",
+      "label": "субкультура — это культура",
+      "text": "Считает, что неформальность определяется культурой, а не бытом."
+    },
+    {
+      "id": "pedant",
+      "label": "душнила",
+      "text": "Поправляет факты, ударения и требует метрик."
+    },
+    {
+      "id": "cat-person",
+      "label": "кошатник",
+      "text": "Кошки, манулы, плюшевые коты."
+    },
+    {
+      "id": "night-owl",
+      "label": "сова",
+      "text": "Ложится под утро, качается ночью."
+    },
+    {
+      "id": "workaholic",
+      "label": "пашет сменами",
+      "text": "12–14 часов на работе."
+    },
+    {
+      "id": "storyteller",
+      "label": "байки",
+      "text": "Рассказывает дикие истории из жизни."
+    },
+    {
+      "id": "lecturer",
+      "label": "лектор",
+      "text": "Читает или готов читать лекции."
+    },
+    {
+      "id": "named-vlad",
+      "label": "зовут Владислав",
+      "text": "Его зовут Владислав."
+    },
+    {
+      "id": "vlad-lover",
+      "label": "страсть к Владиславам",
+      "text": "Неравнодушна к Владиславам."
+    }
+  ],
+  "traitRules": [
+    {
+      "from": "chat-admin",
+      "to": "banhammer",
+      "score": 1,
+      "reason": "коллеги по банам"
+    },
+    {
+      "from": "gensec",
+      "to": "chat-admin",
+      "score": 2,
+      "reason": "служит своему Дрону"
+    },
+    {
+      "from": "party-org",
+      "to": "party-org",
+      "score": 1,
+      "reason": "свои организаторы"
+    },
+    {
+      "from": "party-org",
+      "to": "dj",
+      "score": 1,
+      "reason": "зовёт за пульт",
+      "fromAlso": "gup-crew"
+    },
+    {
+      "from": "dj",
+      "to": "party-org",
+      "score": 1,
+      "reason": "даёт сеты"
+    },
+    {
+      "from": "band-member",
+      "to": "band-member",
+      "score": 1,
+      "reason": "музыканты"
+    },
+    {
+      "from": "shutterbug",
+      "to": "party-org",
+      "score": 1,
+      "reason": "снимает их тусы"
+    },
+    {
+      "from": "party-org",
+      "to": "shutterbug",
+      "score": 1,
+      "reason": "нужен фотограф"
+    },
+    {
+      "to": "afisha",
+      "score": 1,
+      "reason": "кидает анонсы",
+      "fromAll": true
+    },
+    {
+      "from": "butt-news",
+      "to": "butt-news",
+      "score": 1,
+      "reason": "вместе ведут жопную рубрику"
+    },
+    {
+      "from": "vtm",
+      "to": "vtm",
+      "score": 1,
+      "reason": "вместе по Маскараду"
+    },
+    {
+      "from": "tabletop",
+      "to": "tabletop",
+      "score": 1,
+      "reason": "соберут партию"
+    },
+    {
+      "from": "tabletop",
+      "to": "miniatures",
+      "score": 1,
+      "reason": "покрасит армию"
+    },
+    {
+      "from": "gamer",
+      "to": "gamer",
+      "score": 1,
+      "reason": "геймерский разговор"
+    },
+    {
+      "from": "vibe-coder",
+      "to": "vibe-coder",
+      "score": 1,
+      "reason": "вайбкодят вместе"
+    },
+    {
+      "from": "anti-ai-art",
+      "to": "ai-art",
+      "score": -1,
+      "reason": "нейроарт выглядит как говно"
+    },
+    {
+      "from": "ai-art",
+      "to": "anti-ai-art",
+      "score": -1,
+      "reason": "не ценит нейроарт"
+    },
+    {
+      "from": "game-dev",
+      "to": "game-dev",
+      "score": 1,
+      "reason": "гот-чат соберёт студию"
+    },
+    {
+      "from": "hardware",
+      "to": "hardware",
+      "score": 1,
+      "reason": "меряются видюхами"
+    },
+    {
+      "from": "it-guy",
+      "to": "it-guy",
+      "score": 1,
+      "reason": "айтишники"
+    },
+    {
+      "from": "iron",
+      "to": "iron",
+      "score": 1,
+      "reason": "на одной волне по залу"
+    },
+    {
+      "from": "bench-100",
+      "to": "bench-100",
+      "score": 1,
+      "reason": "меряются жимом"
+    },
+    {
+      "from": "retro-car",
+      "to": "retro-car",
+      "score": 1,
+      "reason": "ретро-автомобилисты"
+    },
+    {
+      "from": "explorer",
+      "to": "explorer",
+      "score": 1,
+      "reason": "вместе по заброшкам"
+    },
+    {
+      "from": "cemetery",
+      "to": "cemetery",
+      "score": 1,
+      "reason": "кладбищенские прогулки"
+    },
+    {
+      "from": "teetotal",
+      "to": "teetotal",
+      "score": 1,
+      "reason": "трезвый клуб"
+    },
+    {
+      "from": "teetotal",
+      "to": "heavy-drinker",
+      "score": -1,
+      "reason": "не одобряет пьянство"
+    },
+    {
+      "from": "heavy-drinker",
+      "to": "heavy-drinker",
+      "score": 1,
+      "reason": "собутыльники"
+    },
+    {
+      "from": "no-excuses",
+      "to": "heavy-drinker",
+      "score": -1,
+      "reason": "пьяные отмазки бесят",
+      "alsoHas": "storyteller"
+    },
+    {
+      "from": "beer-sommelier",
+      "to": "beer-sommelier",
+      "score": 1,
+      "reason": "спорят о ценах на пиво"
+    },
+    {
+      "from": "brawler",
+      "to": "brawler",
+      "score": 1,
+      "reason": "бойцовский клуб, который мы заслужили"
+    },
+    {
+      "from": "peacemaker",
+      "to": "brawler",
+      "score": -1,
+      "reason": "не любит драки"
+    },
+    {
+      "from": "kg-oldschool",
+      "to": "kg-oldschool",
+      "score": 1,
+      "reason": "свои с Китай-города"
+    },
+    {
+      "from": "cancel-skeptic",
+      "to": "cancel-skeptic",
+      "score": 1,
+      "reason": "вместе за презумпцию невиновности"
+    },
+    {
+      "from": "cancel-skeptic",
+      "to": "believe-victims",
+      "score": -1,
+      "reason": "самосуд без пруфов"
+    },
+    {
+      "from": "believe-victims",
+      "to": "cancel-skeptic",
+      "score": -1,
+      "reason": "защищает подозреваемых"
+    },
+    {
+      "from": "cancel-skeptic",
+      "to": "banhammer",
+      "score": -1,
+      "reason": "банит без разбора"
+    },
+    {
+      "from": "cancel-skeptic",
+      "to": "kicked-out",
+      "score": 1,
+      "reason": "сочувствует изгнанным"
+    },
+    {
+      "from": "dasha-outcast",
+      "to": "dasha-outcast",
+      "score": 1,
+      "reason": "клуб Дашейотверженных"
+    },
+    {
+      "from": "kicked-out",
+      "to": "chat-admin",
+      "score": -1,
+      "reason": "не любит банящих админов",
+      "alsoLacks": "gensec"
+    },
+    {
+      "from": "evil-exes",
+      "to": "evil-exes",
+      "score": 1,
+      "reason": "сидят в Злых Бывших"
+    },
+    {
+      "from": "gup-regular",
+      "to": "gup-crew",
+      "score": 1,
+      "reason": "ходит на их тусы"
+    },
+    {
+      "from": "gup-hater",
+      "to": "gup-crew",
+      "score": -1,
+      "reason": "поехавшие админы ГУПа"
+    },
+    {
+      "from": "burlesque-fan",
+      "to": "burlesque-fan",
+      "score": 1,
+      "reason": "бурлеск — искусство"
+    },
+    {
+      "from": "burlesque-fan",
+      "to": "burlesque-hater",
+      "score": -1,
+      "reason": "обидел артисток"
+    },
+    {
+      "from": "burlesque-hater",
+      "to": "burlesque-fan",
+      "score": -1,
+      "reason": "бурлеск — та же стрипуха"
+    },
+    {
+      "from": "incel-hater",
+      "to": "incel-humor",
+      "score": -1,
+      "reason": "бесят инцельные шутки"
+    },
+    {
+      "from": "incel-humor",
+      "to": "incel-humor",
+      "score": 1,
+      "reason": "скуфендуй-братство"
+    },
+    {
+      "from": "lady",
+      "to": "incel-humor",
+      "score": -1,
+      "reason": "шутки про баб",
+      "fromAlsoLacks": "cynic"
+    },
+    {
+      "from": "lady",
+      "to": "heartbroken",
+      "score": 1,
+      "reason": "женская солидарность",
+      "alsoHas": "lady"
+    },
+    {
+      "from": "heartbroken",
+      "to": "supporter",
+      "score": 1,
+      "reason": "поддержали в беде"
+    },
+    {
+      "from": "supporter",
+      "score": 1,
+      "reason": "всех поддерживает",
+      "toAll": true
+    },
+    {
+      "from": "peacemaker",
+      "to": "needler",
+      "score": -1,
+      "reason": "опять подкалывает"
+    },
+    {
+      "from": "needler",
+      "to": "touchy",
+      "score": 1,
+      "reason": "весело поддеть"
+    },
+    {
+      "from": "touchy",
+      "to": "needler",
+      "score": -1,
+      "reason": "задевают подколы"
+    },
+    {
+      "from": "cinephile",
+      "to": "cinephile",
+      "score": 1,
+      "reason": "обсуждают кино"
+    },
+    {
+      "from": "king-fan",
+      "to": "king-fan",
+      "score": 1,
+      "reason": "про Кинга"
+    },
+    {
+      "from": "dark-music-digger",
+      "to": "dark-music-digger",
+      "score": 1,
+      "reason": "обмениваются треками"
+    },
+    {
+      "from": "ebm",
+      "to": "ebm",
+      "score": 1,
+      "reason": "электро-братство"
+    },
+    {
+      "from": "black-metal",
+      "to": "black-metal",
+      "score": 1,
+      "reason": "блэкари"
+    },
+    {
+      "from": "black-metal",
+      "to": "ebm",
+      "score": -1,
+      "reason": "синтезаторы не тру",
+      "alsoLacks": "black-metal"
+    },
+    {
+      "from": "deathrock",
+      "to": "deathrock",
+      "score": 1,
+      "reason": "дезрок-тусовка"
+    },
+    {
+      "from": "tru-police",
+      "to": "cybergoth",
+      "score": -1,
+      "reason": "косплеит кибера, не тру"
+    },
+    {
+      "from": "cybergoth",
+      "to": "tru-police",
+      "score": -1,
+      "reason": "сам косплеит две извилины"
+    },
+    {
+      "from": "meme-lord",
+      "to": "meme-lord",
+      "score": 1,
+      "reason": "мемы — топливо чата"
+    },
+    {
+      "from": "football",
+      "to": "football-hater",
+      "score": -1,
+      "reason": "не трожь футбол"
+    },
+    {
+      "from": "football-hater",
+      "to": "football",
+      "score": -1,
+      "reason": "дроч на футбол"
+    },
+    {
+      "from": "moscow-native",
+      "to": "moscow-native",
+      "score": 1,
+      "reason": "коренные москвичи"
+    },
+    {
+      "from": "suburb",
+      "to": "suburb",
+      "score": 1,
+      "reason": "замкадыши"
+    },
+    {
+      "from": "normie-theory",
+      "to": "subculture-purist",
+      "score": -1,
+      "reason": "не понимает тейк про нормисов"
+    },
+    {
+      "from": "subculture-purist",
+      "to": "normie-theory",
+      "score": -1,
+      "reason": "смешал всю хуйню"
+    },
+    {
+      "from": "normie-theory",
+      "to": "normie-theory",
+      "score": 1,
+      "reason": "нормисы — новые нефоры"
+    },
+    {
+      "from": "pedant",
+      "to": "pedant",
+      "score": -1,
+      "reason": "душнят друг на друга"
+    },
+    {
+      "from": "cat-person",
+      "to": "cat-person",
+      "score": 1,
+      "reason": "кошатники"
+    },
+    {
+      "from": "night-owl",
+      "to": "night-owl",
+      "score": 1,
+      "reason": "совы"
+    },
+    {
+      "from": "vibe-coder",
+      "to": "vibe-coder",
+      "score": -1,
+      "reason": "пишет код руками, а не нейронкой",
+      "fromLacks": true,
+      "fromAlso": "it-guy"
+    },
+    {
+      "from": "vlad-lover",
+      "score": 1,
+      "reason": "слабость к Владиславам",
+      "toWord": "Владислав"
+    }
+  ],
+  "events": [
+    {
+      "id": "kg-raids",
+      "label": "Облавы на Китай-городе",
+      "text": "После Хэллоуина силовики забирали неформально одетых на КГ, вручали повестки; в чате предупреждали о новых рейдах."
+    },
+    {
+      "id": "gun-cp",
+      "label": "Goths Undead Night × Cyber Psychosis",
+      "text": "21 ноября, клуб «Смена»: сеты MT и DJ Witch Elf, оргкоманда Артура, фото Ткача."
+    },
+    {
+      "id": "tkach-flat",
+      "label": "ДР Ткача на дарк-флете",
+      "text": "День рождения Ткача: знакомый из фолк-тусы полез драться, Морти вывели в такси, видео снимал Андрей Т."
+    },
+    {
+      "id": "tigran-case",
+      "label": "Дело Тиграна",
+      "text": "Публичные обвинения Тиграна; чат раскололся на «всё правда» и «пусть разбирается суд»."
+    },
+    {
+      "id": "strigoi-night",
+      "label": "Ночь Стригоев",
+      "text": "Камера Обскура в «100 грешниках»: вамп-бурлеск, кружки, регистрация через приложение."
+    },
+    {
+      "id": "burlesque-war",
+      "label": "Бурлеск-срач",
+      "text": "Игорь назвал выступление «вниманиеблядством» и удалял мемы; спор о вульгарности и искусстве."
+    },
+    {
+      "id": "napkin-scandal",
+      "label": "Салфеточный скандал в Нейборе",
+      "text": "Бармены Нейборхуда наехали на Женю из-за салфеток в туалете и выгнали тусовку в 3:40."
+    },
+    {
+      "id": "dasha-banfall",
+      "label": "Банопад Даши Грим",
+      "text": "Выяснилось, что у Даши в ЧС полчата: Воеслав, Виктор, Kay, Dimu."
+    },
+    {
+      "id": "spb-witchhunt",
+      "label": "Травля из «Готического форума»",
+      "text": "Питерская админша обвинила Корментора без пруфов и оскорбляла вступившуюся Аки."
+    },
+    {
+      "id": "cormentor-ban",
+      "label": "Бан Корментора",
+      "text": "Киселев забанил Корментора по личной просьбе Артура; Аки и Марк требовали разбана."
+    },
+    {
+      "id": "normie-war",
+      "label": "Нормис-срач",
+      "text": "Ли против Киселева: кто нормис — тот, кто «живёт как все», или вопрос культуры."
+    },
+    {
+      "id": "gta6",
+      "label": "Релиз GTA VI",
+      "text": "Вышла GTA 6: «GOYDA 6», кооп, кто брал отпуск ради игр."
+    },
+    {
+      "id": "sacrothorn",
+      "label": "Sacrothorn solo",
+      "text": "Концерт Sacrothorn: Александра звала, Ткач снимал как фотограф."
+    },
+    {
+      "id": "oberwave",
+      "label": "OBERWAVE в Берёзке",
+      "text": "27 ноября, промокод FUCKSNEG; Tea и Dimu звали народ."
+    },
+    {
+      "id": "spirit-night",
+      "label": "Спирич 28-го",
+      "text": "Ешка собирала народ по чатам, Джиза делал опросы, Дрон «Шрёдингера»."
+    },
+    {
+      "id": "inferno-night",
+      "label": "Ночь в Инферно",
+      "text": "Хоррор-панк в Инферно, караоке-киш, афтерпати за пультом."
+    },
+    {
+      "id": "vinyl-null",
+      "label": "VINYL ENTER.NULL",
+      "text": "Виниловая сессия пяти диджеев в пятницу 6-го."
+    },
+    {
+      "id": "cemetery-27",
+      "label": "Кладбище 27-го",
+      "text": "Андрей П. звал всех навестить погибшего одноклассника на кладбище."
+    }
+  ],
+  "eventRules": [
+    {
+      "from": "gun-cp",
+      "to": "gun-cp",
+      "score": 1,
+      "reason": "тусили на GUN×CP"
+    },
+    {
+      "from": "burlesque-war",
+      "to": "burlesque-war",
+      "score": -1,
+      "reason": "переругались из-за бурлеска"
+    }
+  ],
+  "pairs": [
+    {
+      "from": "6",
+      "to": "1",
+      "score": 2,
+      "reason": "с Дроном с первых тус на Китай-городе",
+      "trait": "kg-oldschool"
+    },
+    {
+      "from": "1",
+      "to": "6",
+      "score": 2,
+      "reason": "старый товарищ по Китай-городу"
+    },
+    {
+      "from": "6",
+      "to": "3",
+      "score": 2,
+      "reason": "вместе зависают в Книжном"
+    },
+    {
+      "from": "3",
+      "to": "6",
+      "score": 2,
+      "reason": "Игорь всегда впишется"
+    },
+    {
+      "from": "6",
+      "to": "5",
+      "score": 2,
+      "reason": "таскает его по заброшкам",
+      "trait": "explorer"
+    },
+    {
+      "from": "5",
+      "to": "6",
+      "score": 2,
+      "reason": "напарник по заброшкам",
+      "trait": "explorer"
+    },
+    {
+      "from": "8",
+      "to": "5",
+      "score": 2,
+      "reason": "раз мы с тобой дружим"
+    },
+    {
+      "from": "5",
+      "to": "8",
+      "score": 2,
+      "reason": "вместе пилят игры",
+      "trait": "game-dev"
+    },
+    {
+      "from": "31",
+      "to": "1",
+      "score": 2,
+      "reason": "генсек при Главготе",
+      "trait": "gensec"
+    },
+    {
+      "from": "1",
+      "to": "31",
+      "score": 1,
+      "reason": "верный генсек"
+    },
+    {
+      "from": "7",
+      "to": "13",
+      "score": 2,
+      "reason": "вступился за неё в травле",
+      "event": "spb-witchhunt"
+    },
+    {
+      "from": "13",
+      "to": "7",
+      "score": 2,
+      "reason": "единственный, кто поддержал после бана",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "19",
+      "to": "11",
+      "score": 2,
+      "reason": "вместе делали GUN×CP",
+      "event": "gun-cp"
+    },
+    {
+      "from": "11",
+      "to": "19",
+      "score": 2,
+      "reason": "её сет держал вечер",
+      "event": "gun-cp"
+    },
+    {
+      "from": "13",
+      "to": "24",
+      "score": 2,
+      "reason": "вписывалась за него против форума",
+      "event": "spb-witchhunt"
+    },
+    {
+      "from": "24",
+      "to": "13",
+      "score": 2,
+      "reason": "защищала его до конца",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "5",
+      "to": "24",
+      "score": 2,
+      "reason": "приютил в «Злых Бывших»",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "24",
+      "to": "5",
+      "score": 1,
+      "reason": "приютил после бана",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "9",
+      "to": "26",
+      "score": 2,
+      "reason": "вместе в настолки и GTA",
+      "event": "gta6"
+    },
+    {
+      "from": "26",
+      "to": "9",
+      "score": 2,
+      "reason": "партия в сборе"
+    },
+    {
+      "from": "16",
+      "to": "7",
+      "score": 1,
+      "reason": "поддержал после расставания"
+    },
+    {
+      "from": "16",
+      "to": "27",
+      "score": 1,
+      "reason": "утешал её"
+    },
+    {
+      "from": "18",
+      "to": "16",
+      "score": 1,
+      "reason": "подставила плечо"
+    },
+    {
+      "from": "51",
+      "to": "54",
+      "score": 2,
+      "reason": "собутыльник",
+      "trait": "heavy-drinker"
+    },
+    {
+      "from": "54",
+      "to": "51",
+      "score": 1,
+      "reason": "собутыльник"
+    },
+    {
+      "from": "22",
+      "to": "31",
+      "score": 1,
+      "reason": "ходят вместе на тусы"
+    },
+    {
+      "from": "10",
+      "to": "19",
+      "score": 1,
+      "reason": "снимал её сет",
+      "event": "gun-cp"
+    },
+    {
+      "from": "11",
+      "to": "10",
+      "score": 1,
+      "reason": "фотограф на всех тусах"
+    },
+    {
+      "from": "10",
+      "to": "55",
+      "score": 2,
+      "reason": "снимал с ним видео на ДР",
+      "event": "tkach-flat"
+    },
+    {
+      "from": "55",
+      "to": "10",
+      "score": 2,
+      "reason": "друзья по дарк-флету",
+      "event": "tkach-flat"
+    },
+    {
+      "from": "21",
+      "to": "10",
+      "score": 1,
+      "reason": "был у него на ДР",
+      "event": "tkach-flat"
+    },
+    {
+      "from": "30",
+      "to": "19",
+      "score": 1,
+      "reason": "соседки за пультом",
+      "event": "gun-cp"
+    },
+    {
+      "from": "19",
+      "to": "30",
+      "score": 1,
+      "reason": "соседки за пультом",
+      "event": "gun-cp"
+    },
+    {
+      "from": "36",
+      "to": "1",
+      "score": 2,
+      "reason": "написал посвящение Главготу"
+    },
+    {
+      "from": "1",
+      "to": "36",
+      "score": 1,
+      "reason": "ценит посвящение"
+    },
+    {
+      "from": "20",
+      "to": "23",
+      "score": 1,
+      "reason": "вместе собирали народ на Спирич",
+      "event": "spirit-night"
+    },
+    {
+      "from": "23",
+      "to": "20",
+      "score": 1,
+      "reason": "вместе собирали народ на Спирич",
+      "event": "spirit-night"
+    },
+    {
+      "from": "29",
+      "to": "23",
+      "score": 1,
+      "reason": "пришёл по его опросу",
+      "event": "spirit-night"
+    },
+    {
+      "from": "49",
+      "to": "56",
+      "score": 2,
+      "reason": "весь вечер вместе в Инферно",
+      "event": "inferno-night"
+    },
+    {
+      "from": "56",
+      "to": "49",
+      "score": 2,
+      "reason": "весь вечер вместе в Инферно",
+      "event": "inferno-night"
+    },
+    {
+      "from": "25",
+      "to": "6",
+      "score": 1,
+      "reason": "вместе на афтерпати",
+      "event": "inferno-night"
+    },
+    {
+      "from": "17",
+      "to": "42",
+      "score": 1,
+      "reason": "вместе на виниловой сессии",
+      "event": "vinyl-null"
+    },
+    {
+      "from": "42",
+      "to": "17",
+      "score": 1,
+      "reason": "вместе на виниловой сессии",
+      "event": "vinyl-null"
+    },
+    {
+      "from": "22",
+      "to": "47",
+      "score": 1,
+      "reason": "позвала на винил",
+      "event": "vinyl-null"
+    },
+    {
+      "from": "33",
+      "to": "22",
+      "score": 1,
+      "reason": "встретились на винил-сессии",
+      "event": "vinyl-null"
+    },
+    {
+      "from": "18",
+      "to": "2",
+      "score": 1,
+      "reason": "вместе звали народ в Берёзку",
+      "event": "oberwave"
+    },
+    {
+      "from": "2",
+      "to": "18",
+      "score": 1,
+      "reason": "вместе звали народ в Берёзку",
+      "event": "oberwave"
+    },
+    {
+      "from": "43",
+      "to": "10",
+      "score": 1,
+      "reason": "снимал концерт, на который она звала",
+      "event": "sacrothorn"
+    },
+    {
+      "from": "10",
+      "to": "43",
+      "score": 1,
+      "reason": "позвала на хороший концерт",
+      "event": "sacrothorn"
+    },
+    {
+      "from": "3",
+      "to": "12",
+      "score": 1,
+      "reason": "пришёл на кладбище",
+      "event": "cemetery-27"
+    },
+    {
+      "from": "12",
+      "to": "3",
+      "score": 2,
+      "reason": "поддержал в память об однокласснике",
+      "event": "cemetery-27"
+    },
+    {
+      "from": "39",
+      "to": "3",
+      "score": 1,
+      "reason": "кладбищенский знаток",
+      "trait": "cemetery"
+    },
+    {
+      "from": "30",
+      "to": "22",
+      "score": 1,
+      "reason": "вместе выгнали из Нейбора",
+      "event": "napkin-scandal"
+    },
+    {
+      "from": "22",
+      "to": "30",
+      "score": 1,
+      "reason": "вместе выгнали из Нейбора",
+      "event": "napkin-scandal"
+    },
+    {
+      "from": "1",
+      "to": "30",
+      "score": 1,
+      "reason": "вступился за тусовку перед барменами",
+      "event": "napkin-scandal"
+    },
+    {
+      "from": "31",
+      "to": "9",
+      "score": 1,
+      "reason": "кооп в GTA",
+      "event": "gta6"
+    },
+    {
+      "from": "9",
+      "to": "31",
+      "score": 1,
+      "reason": "кооп в GTA",
+      "event": "gta6"
+    },
+    {
+      "from": "17",
+      "to": "5",
+      "score": 1,
+      "reason": "кооп в GTA",
+      "event": "gta6"
+    },
+    {
+      "from": "5",
+      "to": "17",
+      "score": 1,
+      "reason": "вайбкодят на одних моделях",
+      "trait": "vibe-coder"
+    },
+    {
+      "from": "14",
+      "to": "17",
+      "score": 1,
+      "reason": "меряются железом",
+      "trait": "hardware"
+    },
+    {
+      "from": "17",
+      "to": "14",
+      "score": 1,
+      "reason": "меряются железом",
+      "trait": "hardware"
+    },
+    {
+      "from": "10",
+      "to": "35",
+      "score": 1,
+      "reason": "обсуждают старые тачки",
+      "trait": "retro-car"
+    },
+    {
+      "from": "35",
+      "to": "10",
+      "score": 1,
+      "reason": "обсуждают старые тачки",
+      "trait": "retro-car"
+    },
+    {
+      "from": "31",
+      "to": "5",
+      "score": 2,
+      "reason": "встал на его сторону",
+      "event": "normie-war"
+    },
+    {
+      "from": "5",
+      "to": "31",
+      "score": 2,
+      "reason": "поддержал в споре",
+      "event": "normie-war"
+    },
+    {
+      "from": "41",
+      "to": "1",
+      "score": 1,
+      "reason": "согласен с Дроном",
+      "event": "normie-war"
+    },
+    {
+      "from": "1",
+      "to": "41",
+      "score": 1,
+      "reason": "понял тейк про культуру",
+      "event": "normie-war"
+    },
+    {
+      "from": "2",
+      "to": "3",
+      "score": 1,
+      "reason": "предупреждал об облавах",
+      "event": "kg-raids"
+    },
+    {
+      "from": "3",
+      "to": "2",
+      "score": 1,
+      "reason": "вовремя предупредил",
+      "event": "kg-raids"
+    },
+    {
+      "from": "16",
+      "to": "2",
+      "score": 1,
+      "reason": "рассказал, где облава",
+      "event": "kg-raids"
+    },
+    {
+      "from": "57",
+      "to": "6",
+      "score": 1,
+      "reason": "знакомы с тех времён",
+      "event": "kg-raids",
+      "trait": "kg-oldschool"
+    },
+    {
+      "from": "31",
+      "to": "6",
+      "score": 1,
+      "reason": "оба не прочь подраться",
+      "trait": "brawler"
+    },
+    {
+      "from": "6",
+      "to": "31",
+      "score": 1,
+      "reason": "оба не прочь подраться",
+      "trait": "brawler"
+    },
+    {
+      "from": "32",
+      "to": "8",
+      "score": 1,
+      "reason": "обмениваются мемами",
+      "trait": "meme-lord"
+    },
+    {
+      "from": "12",
+      "to": "8",
+      "score": 1,
+      "reason": "мемы из одной помойки",
+      "trait": "meme-lord"
+    },
+    {
+      "from": "2",
+      "to": "12",
+      "score": 1,
+      "reason": "жопная рубрика на двоих",
+      "trait": "butt-news"
+    },
+    {
+      "from": "12",
+      "to": "2",
+      "score": 1,
+      "reason": "жопная рубрика на двоих",
+      "trait": "butt-news"
+    },
+    {
+      "from": "4",
+      "to": "23",
+      "score": 1,
+      "reason": "меряются жимом",
+      "trait": "bench-100"
+    },
+    {
+      "from": "23",
+      "to": "4",
+      "score": 1,
+      "reason": "меряются жимом",
+      "trait": "bench-100"
+    },
+    {
+      "from": "4",
+      "to": "13",
+      "score": 1,
+      "reason": "против банхаммера по подругам",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "13",
+      "to": "4",
+      "score": 1,
+      "reason": "поддержал против бана",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "4",
+      "to": "24",
+      "score": 1,
+      "reason": "зря забанили",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "7",
+      "to": "24",
+      "score": 1,
+      "reason": "требовал разбана",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "3",
+      "to": "24",
+      "score": 1,
+      "reason": "сочувствует забаненному",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "27",
+      "to": "9",
+      "score": 1,
+      "reason": "оба гасят срачи",
+      "trait": "peacemaker"
+    },
+    {
+      "from": "9",
+      "to": "27",
+      "score": 1,
+      "reason": "оба гасят срачи",
+      "trait": "peacemaker"
+    },
+    {
+      "from": "27",
+      "to": "16",
+      "score": 1,
+      "reason": "понимает, каково после расставания",
+      "trait": "heartbroken"
+    },
+    {
+      "from": "18",
+      "to": "13",
+      "score": 1,
+      "reason": "возмутилась травлей",
+      "event": "spb-witchhunt"
+    },
+    {
+      "from": "2",
+      "to": "13",
+      "score": 1,
+      "reason": "за неё против форума",
+      "event": "spb-witchhunt"
+    },
+    {
+      "from": "4",
+      "to": "7",
+      "score": 1,
+      "reason": "вместе против травли",
+      "event": "spb-witchhunt"
+    },
+    {
+      "from": "20",
+      "to": "40",
+      "score": 1,
+      "reason": "бурлеск — искусство",
+      "event": "burlesque-war",
+      "trait": "burlesque-fan"
+    },
+    {
+      "from": "40",
+      "to": "20",
+      "score": 1,
+      "reason": "бурлеск — искусство",
+      "event": "burlesque-war",
+      "trait": "burlesque-fan"
+    },
+    {
+      "from": "28",
+      "to": "20",
+      "score": 1,
+      "reason": "вместе защищали артисток",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "55",
+      "to": "40",
+      "score": 1,
+      "reason": "выступление было красивым",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "4",
+      "to": "6",
+      "score": 1,
+      "reason": "мемы удалял по делу",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "14",
+      "to": "6",
+      "score": 1,
+      "reason": "согласен про бурлеск",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "38",
+      "to": "6",
+      "score": 1,
+      "reason": "согласен про бурлеск",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "3",
+      "to": "5",
+      "score": 1,
+      "reason": "рубятся в одни игры",
+      "trait": "gamer"
+    },
+    {
+      "from": "5",
+      "to": "3",
+      "score": 1,
+      "reason": "рубятся в одни игры",
+      "trait": "gamer"
+    },
+    {
+      "from": "1",
+      "to": "18",
+      "score": 1,
+      "reason": "играют в Маскарад",
+      "trait": "vtm"
+    },
+    {
+      "from": "18",
+      "to": "1",
+      "score": 1,
+      "reason": "играют в Маскарад",
+      "trait": "vtm"
+    },
+    {
+      "from": "1",
+      "to": "16",
+      "score": 1,
+      "reason": "играют в Маскарад",
+      "trait": "vtm"
+    },
+    {
+      "from": "16",
+      "to": "1",
+      "score": 1,
+      "reason": "играют в Маскарад",
+      "trait": "vtm"
+    },
+    {
+      "from": "1",
+      "to": "9",
+      "score": 1,
+      "reason": "водит настолку",
+      "trait": "tabletop"
+    },
+    {
+      "from": "9",
+      "to": "1",
+      "score": 1,
+      "reason": "водит настолку",
+      "trait": "tabletop"
+    },
+    {
+      "from": "7",
+      "to": "1",
+      "score": 1,
+      "reason": "знакомы с Китай-города",
+      "trait": "kg-oldschool"
+    },
+    {
+      "from": "1",
+      "to": "7",
+      "score": 1,
+      "reason": "знакомы с Китай-города",
+      "trait": "kg-oldschool"
+    },
+    {
+      "from": "15",
+      "to": "1",
+      "score": 1,
+      "reason": "админ понимает баны",
+      "event": "dasha-banfall",
+      "trait": "banhammer"
+    },
+    {
+      "from": "11",
+      "to": "1",
+      "score": 1,
+      "reason": "забанил по его просьбе",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "1",
+      "to": "11",
+      "score": 1,
+      "reason": "помогает с тусами"
+    },
+    {
+      "from": "10",
+      "to": "6",
+      "score": 1,
+      "reason": "снимал его на тусе",
+      "event": "gun-cp"
+    },
+    {
+      "from": "24",
+      "to": "38",
+      "score": 1,
+      "reason": "скуфендуй-братство",
+      "trait": "incel-humor"
+    },
+    {
+      "from": "38",
+      "to": "24",
+      "score": 1,
+      "reason": "скуфендуй-братство",
+      "trait": "incel-humor"
+    },
+    {
+      "from": "48",
+      "to": "18",
+      "score": 1,
+      "reason": "обмениваются треками",
+      "trait": "dark-music-digger"
+    },
+    {
+      "from": "58",
+      "to": "7",
+      "score": 1,
+      "reason": "обсуждают Кинга",
+      "trait": "king-fan"
+    },
+    {
+      "from": "7",
+      "to": "58",
+      "score": 1,
+      "reason": "обсуждают Кинга",
+      "trait": "king-fan"
+    },
+    {
+      "from": "46",
+      "to": "3",
+      "score": 1,
+      "reason": "любит его байки",
+      "trait": "storyteller"
+    },
+    {
+      "from": "53",
+      "to": "50",
+      "score": 1,
+      "reason": "вместе играют",
+      "trait": "gamer"
+    },
+    {
+      "from": "50",
+      "to": "53",
+      "score": 1,
+      "reason": "вместе играют",
+      "trait": "gamer"
+    },
+    {
+      "from": "59",
+      "to": "28",
+      "score": 1,
+      "reason": "обе кошатницы",
+      "trait": "cat-person"
+    },
+    {
+      "from": "34",
+      "to": "8",
+      "score": 1,
+      "reason": "вещи всё ещё у него"
+    },
+    {
+      "from": "47",
+      "to": "34",
+      "score": 1,
+      "reason": "вместе на ГУПе",
+      "trait": "gup-regular"
+    },
+    {
+      "from": "44",
+      "to": "51",
+      "score": 1,
+      "reason": "вместе гоняют косплейщиков",
+      "trait": "tru-police"
+    },
+    {
+      "from": "51",
+      "to": "44",
+      "score": 1,
+      "reason": "вместе гоняют косплейщиков",
+      "trait": "tru-police"
+    },
+    {
+      "from": "37",
+      "to": "3",
+      "score": 1,
+      "reason": "тоже за презумпцию невиновности",
+      "trait": "cancel-skeptic"
+    },
+    {
+      "from": "22",
+      "to": "10",
+      "score": 1,
+      "reason": "советует, куда поехать",
+      "trait": "traveler"
+    },
+    {
+      "from": "13",
+      "to": "1",
+      "score": -2,
+      "reason": "забанил друга по прихоти",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "1",
+      "to": "13",
+      "score": -2,
+      "reason": "устраивает истерики в чате",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "13",
+      "to": "11",
+      "score": -2,
+      "reason": "бан по личной просьбе",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "11",
+      "to": "13",
+      "score": -1,
+      "reason": "лезет в чужие разборки",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "4",
+      "to": "11",
+      "score": -2,
+      "reason": "банхаммер по подругам",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "24",
+      "to": "1",
+      "score": -2,
+      "reason": "забанил без разговора",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "1",
+      "to": "24",
+      "score": -2,
+      "reason": "давно напрашивался",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "11",
+      "to": "24",
+      "score": -2,
+      "reason": "лично просил бан",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "24",
+      "to": "11",
+      "score": -1,
+      "reason": "сдал админу",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "1",
+      "to": "5",
+      "score": -1,
+      "reason": "не понимает, что такое нормисы",
+      "event": "normie-war"
+    },
+    {
+      "from": "5",
+      "to": "1",
+      "score": -1,
+      "reason": "душит культурой",
+      "event": "normie-war"
+    },
+    {
+      "from": "41",
+      "to": "5",
+      "score": -1,
+      "reason": "смешал всю хуйню",
+      "event": "normie-war"
+    },
+    {
+      "from": "28",
+      "to": "6",
+      "score": -2,
+      "reason": "назвал выступление вниманиеблядством",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "6",
+      "to": "28",
+      "score": -1,
+      "reason": "защищает стрипуху",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "28",
+      "to": "38",
+      "score": -1,
+      "reason": "бесят шутки про баб",
+      "trait": "incel-humor"
+    },
+    {
+      "from": "28",
+      "to": "14",
+      "score": -1,
+      "reason": "поддакивал Игорю",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "28",
+      "to": "4",
+      "score": -1,
+      "reason": "поддакивал Игорю",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "1",
+      "to": "14",
+      "score": -1,
+      "reason": "душнит",
+      "trait": "pedant"
+    },
+    {
+      "from": "40",
+      "to": "14",
+      "score": -1,
+      "reason": "обесценивал выступление",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "26",
+      "to": "14",
+      "score": -1,
+      "reason": "обесценивал выступление",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "60",
+      "to": "8",
+      "score": -1,
+      "reason": "неприятный тип",
+      "trait": "touchy"
+    },
+    {
+      "from": "8",
+      "to": "60",
+      "score": -1,
+      "reason": "цепляется к словам"
+    },
+    {
+      "from": "60",
+      "to": "4",
+      "score": -1,
+      "reason": "подколы не по делу",
+      "trait": "needler"
+    },
+    {
+      "from": "60",
+      "to": "5",
+      "score": -1,
+      "reason": "спорили в чате"
+    },
+    {
+      "from": "30",
+      "to": "8",
+      "score": -2,
+      "reason": "оправдывал Тиграна",
+      "event": "tigran-case"
+    },
+    {
+      "from": "8",
+      "to": "30",
+      "score": -1,
+      "reason": "топит без пруфов",
+      "event": "tigran-case"
+    },
+    {
+      "from": "30",
+      "to": "3",
+      "score": -1,
+      "reason": "оправдывал Тиграна",
+      "event": "tigran-case"
+    },
+    {
+      "from": "3",
+      "to": "30",
+      "score": -1,
+      "reason": "самосуд без пруфов",
+      "event": "tigran-case"
+    },
+    {
+      "from": "30",
+      "to": "4",
+      "score": -1,
+      "reason": "обесценивал жертв",
+      "event": "tigran-case"
+    },
+    {
+      "from": "51",
+      "to": "45",
+      "score": -2,
+      "reason": "киберкосплей с двумя извилинами",
+      "trait": "cybergoth"
+    },
+    {
+      "from": "45",
+      "to": "51",
+      "score": -1,
+      "reason": "сам косплеит тру",
+      "trait": "tru-police"
+    },
+    {
+      "from": "38",
+      "to": "20",
+      "score": -1,
+      "reason": "спорили про бурлеск",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "20",
+      "to": "38",
+      "score": -1,
+      "reason": "спорили про бурлеск",
+      "event": "burlesque-war"
+    },
+    {
+      "from": "4",
+      "to": "8",
+      "score": -1,
+      "reason": "любит его подкалывать",
+      "trait": "needler"
+    },
+    {
+      "from": "2",
+      "to": "15",
+      "score": -1,
+      "reason": "оказался у неё в ЧС",
+      "event": "dasha-banfall"
+    },
+    {
+      "from": "8",
+      "to": "15",
+      "score": -1,
+      "reason": "оказался у неё в ЧС",
+      "event": "dasha-banfall"
+    },
+    {
+      "from": "14",
+      "to": "15",
+      "score": -1,
+      "reason": "оказался у неё в ЧС",
+      "event": "dasha-banfall"
+    },
+    {
+      "from": "4",
+      "to": "15",
+      "score": -1,
+      "reason": "оказался у неё в ЧС",
+      "event": "dasha-banfall"
+    },
+    {
+      "from": "37",
+      "to": "2",
+      "score": -1,
+      "reason": "спорят о мелочах",
+      "trait": "pedant"
+    },
+    {
+      "from": "2",
+      "to": "37",
+      "score": -1,
+      "reason": "душнит"
+    },
+    {
+      "from": "11",
+      "to": "2",
+      "score": -1,
+      "reason": "ныл про регистрацию",
+      "event": "strigoi-night"
+    },
+    {
+      "from": "2",
+      "to": "11",
+      "score": -1,
+      "reason": "регистрация через приложение",
+      "event": "strigoi-night"
+    },
+    {
+      "from": "20",
+      "to": "11",
+      "score": -1,
+      "reason": "бардак с регой",
+      "event": "strigoi-night"
+    },
+    {
+      "from": "1",
+      "to": "3",
+      "score": -1,
+      "reason": "опять байки про Аркадия",
+      "trait": "storyteller"
+    },
+    {
+      "from": "3",
+      "to": "1",
+      "score": -1,
+      "reason": "баны как сталинские репрессии",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "7",
+      "to": "11",
+      "score": -1,
+      "reason": "устроил бан из-за личного",
+      "event": "cormentor-ban"
+    },
+    {
+      "from": "44",
+      "to": "6",
+      "score": -1,
+      "reason": "спорили про Тиграна",
+      "event": "tigran-case"
+    },
+    {
+      "from": "6",
+      "to": "8",
+      "score": -1,
+      "reason": "зацепились в чате",
+      "trait": "brawler"
+    },
+    {
+      "from": "27",
+      "to": "4",
+      "score": -1,
+      "reason": "опять подкалывает",
+      "trait": "needler"
+    },
+    {
+      "from": "29",
+      "to": "38",
+      "score": -1,
+      "reason": "бесят его шутки"
+    }
+  ],
+  "bondPerks": [
+    {
+      "id": "couple",
+      "label": "пара",
+      "score": 3,
+      "text": "Встречаются или постоянно ходят вместе."
+    },
+    {
+      "id": "past-peace",
+      "label": "бывшие без обид",
+      "score": 1,
+      "text": "Были вместе, расстались спокойно."
+    },
+    {
+      "id": "blacklist",
+      "label": "чёрный список",
+      "score": -3,
+      "text": "Один занёс другого в ЧС."
+    }
+  ],
+  "bonds": [
+    {
+      "a": "22",
+      "b": "31",
+      "perkId": "couple"
+    },
+    {
+      "a": "49",
+      "b": "56",
+      "perkId": "couple"
+    },
+    {
+      "a": "8",
+      "b": "59",
+      "perkId": "past-peace"
+    },
+    {
+      "a": "8",
+      "b": "34",
+      "perkId": "past-peace"
+    },
+    {
+      "a": "15",
+      "b": "8",
+      "perkId": "blacklist"
+    },
+    {
+      "a": "15",
+      "b": "14",
+      "perkId": "blacklist"
+    },
+    {
+      "a": "15",
+      "b": "4",
+      "perkId": "blacklist"
+    }
+  ],
+  "notes": [
+    {
+      "a": "40",
+      "b": "1",
+      "from": "40",
+      "to": "1",
+      "text": "ждёт его на каждой тусе",
+      "score": 1
+    },
+    {
+      "a": "1",
+      "b": "40",
+      "from": "1",
+      "to": "40",
+      "text": "«Федька, нахуя постить такие фотки»",
+      "score": -1
+    },
+    {
+      "a": "6",
+      "b": "1",
+      "from": "6",
+      "to": "1",
+      "text": "«он со мной будет в другом месте»",
+      "score": 1
+    },
+    {
+      "a": "15",
+      "b": "8",
+      "from": "15",
+      "to": "8",
+      "text": "при знакомстве: «даже за деньги не стал бы»",
+      "score": -1
+    }
+  ]
+}
