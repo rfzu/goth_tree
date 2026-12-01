@@ -1,5 +1,5 @@
 {
-  "actual_count": 60,
+  "actual_count": 59,
   "people": [
     {
       "id": "1",
@@ -371,23 +371,6 @@
         "burlesque-war",
         "dasha-banfall",
         "gta6"
-      ]
-    },
-    {
-      "id": "15",
-      "number": 15,
-      "name": "Даша Грим",
-      "traits": [
-        "lady",
-        "banhammer",
-        "believe-victims",
-        "needler",
-        "gup-hater"
-      ],
-      "events": [
-        "dasha-banfall",
-        "burlesque-war",
-        "cormentor-ban"
       ]
     },
     {
@@ -2801,14 +2784,6 @@
       "trait": "kg-oldschool"
     },
     {
-      "from": "15",
-      "to": "1",
-      "score": 1,
-      "reason": "админ понимает баны",
-      "event": "dasha-banfall",
-      "trait": "banhammer"
-    },
-    {
       "from": "11",
       "to": "1",
       "score": 1,
@@ -3169,34 +3144,6 @@
       "trait": "needler"
     },
     {
-      "from": "2",
-      "to": "15",
-      "score": -1,
-      "reason": "оказался у неё в ЧС",
-      "event": "dasha-banfall"
-    },
-    {
-      "from": "8",
-      "to": "15",
-      "score": -1,
-      "reason": "оказался у неё в ЧС",
-      "event": "dasha-banfall"
-    },
-    {
-      "from": "14",
-      "to": "15",
-      "score": -1,
-      "reason": "оказался у неё в ЧС",
-      "event": "dasha-banfall"
-    },
-    {
-      "from": "4",
-      "to": "15",
-      "score": -1,
-      "reason": "оказался у неё в ЧС",
-      "event": "dasha-banfall"
-    },
-    {
       "from": "37",
       "to": "2",
       "score": -1,
@@ -3319,21 +3266,6 @@
       "a": "8",
       "b": "34",
       "perkId": "past-peace"
-    },
-    {
-      "a": "15",
-      "b": "8",
-      "perkId": "blacklist"
-    },
-    {
-      "a": "15",
-      "b": "14",
-      "perkId": "blacklist"
-    },
-    {
-      "a": "15",
-      "b": "4",
-      "perkId": "blacklist"
     }
   ],
   "notes": [
@@ -3360,14 +3292,6 @@
       "to": "1",
       "text": "«он со мной будет в другом месте»",
       "score": 1
-    },
-    {
-      "a": "15",
-      "b": "8",
-      "from": "15",
-      "to": "8",
-      "text": "при знакомстве: «даже за деньги не стал бы»",
-      "score": -1
     }
   ]
 }
